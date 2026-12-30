@@ -1,0 +1,73 @@
+{
+  "target": "pneumonia_risk",
+  "description": "Synthetic clinical cohort for educational pneumonia risk triage modeling.",
+  "features": {
+    "age": {
+      "label": "Age (years)",
+      "min": 1,
+      "max": 95,
+      "default": 62
+    },
+    "spo2": {
+      "label": "SpO2 (%)",
+      "min": 78.0,
+      "max": 100.0,
+      "default": 92.5
+    },
+    "temp_c": {
+      "label": "Temperature (\u00b0C)",
+      "min": 35.5,
+      "max": 40.8,
+      "default": 38.6
+    },
+    "resp_rate": {
+      "label": "Respiratory Rate (breaths/min)",
+      "min": 10,
+      "max": 44,
+      "default": 26
+    },
+    "heart_rate": {
+      "label": "Heart Rate (bpm)",
+      "min": 48,
+      "max": 155,
+      "default": 104
+    },
+    "wbc_count": {
+      "label": "WBC Count (10^9/L)",
+      "min": 2.5,
+      "max": 32.0,
+      "default": 14.8
+    },
+    "crp_mg_l": {
+      "label": "CRP (mg/L)",
+      "min": 0.5,
+      "max": 280.0,
+      "default": 85.0
+    },
+    "smoking_history": {
+      "label": "Smoking History",
+      "type": "binary",
+      "default": 1
+    },
+    "copd_or_asthma": {
+      "label": "COPD or Asthma",
+      "type": "binary",
+      "default": 1
+    },
+    "immunocompromised": {
+      "label": "Immunocompromised",
+      "type": "binary",
+      "default": 0
+    },
+    "diabetes": {
+      "label": "Diabetes",
+      "type": "binary",
+      "default": 0
+    },
+    "recent_viral_uri": {
+      "label": "Recent Viral URI",
+      "type": "binary",
+      "default": 1
+    }
+  }
+}
